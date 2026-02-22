@@ -1,0 +1,106 @@
+
+.div1{
+    margin-left: 89px;
+    margin-top: 29px;
+} h2{
+    margin-left: 60px;
+    margin-top: -37px;
+}
+.div2{
+    margin-top: -49px;
+    margin-left: 1px;
+}
+
+.div3 input{
+    width: 400px;
+    height: 40px;
+    padding-left: 15px;
+    border: 1px solid #ccc;
+    border-radius: 20px 0 0 20px;
+}
+
+.div3 button{
+    border-radius: 0 20px 20px 0;
+}
+.div3{
+    margin-left: 452px;
+    margin-top: -45px;
+    display: flex;
+}
+.div4{
+    margin-top:20px;
+}
+.div5{
+    margin-top: 32px;
+}
+.div6{
+    margin-top: 32px;
+}
+div{
+    margin-top: 35px;
+}
+.div03{
+    margin-left: 922px;
+    margin-top: -33px;
+    background-color: rgb(175, 176, 177);
+    border-radius: 17px;
+    width: 35px;
+}
+.div04{
+    margin-left: 1220px;
+    margin-top: -33px;
+    padding: 5px;
+    background-color: rgb(175, 176, 177);
+    border-radius: 23px;
+    width: 63px;
+}
+.div05{
+    display: flex;
+    gap: 40px;
+    margin-left: 120px;
+    height: 40px;
+    text-decoration: none;
+}
+button{
+    border-radius: 9px;
+    background-color: #ccc;
+    border: none;
+}
+.video1{
+   display: flex;
+   gap: 70px;
+   margin-left: 170px;
+   margin-top:-444px ;
+}
+video{
+    width: 322px;
+    border-radius: 13px;
+}
+.lab{
+    display: flex;
+    margin-left: 133px;
+    margin-top: 60px;
+}
+.di1{
+    margin-left: 75px;
+}
+.di2{
+    margin-left: 95px;
+}
+.video2{
+   display: flex;
+   gap: 70px;
+   margin-left: 170px;
+   margin-top: 2px;
+}
+.lab11{
+    display: flex;
+    margin-left: 133px;
+    margin-top: 60px;
+}
+.di11{
+     margin-left: 100px;
+}
+.di21{
+    margin-left: 122px;
+}
